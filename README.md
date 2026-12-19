@@ -1,3 +1,34 @@
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sakshirakate11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=sakshirakate11\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="180"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sakshirakate11&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sakshirakate11\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180"/> \</p>
+
+## 🔥 GitHub Contribution Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=sakshirakate11&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sakshirakate11\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+## 📈 Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sakshirakate11&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sakshirakate11\&theme=tokyo-night\&hide_border=true)" width="100%"/> \</p>
+
+## 👀 Profile Visitors
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=sakshirakate11&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=sakshirakate11\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
+\</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">   \<a href="[https://github.com/sakshirakate11](https://github.com/sakshirakate11)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://linkedin.com/in/sakshi-rakate](https://linkedin.com/in/sakshi-rakate)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:sakshirakate1111\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+
+\<h3 align="center">✨ Build | Learn | Innovate | Improve ✨\</h3>
+
+\<p align="center">
+&#x20; ⭐ Thank you for visiting my GitHub profile!
+\</p>
 
 # 👩‍💻 SAKSHI BALASAHEB RAKATE
 
