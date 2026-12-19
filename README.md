@@ -314,16 +314,3 @@ Interested in:
 ⭐ Thank you for visiting my GitHub profile!
 
 
-## 🤝 Let's Connect
-
-📧 Email: sakshirakate1111@gmail.com
-
-💼 LinkedIn: [Connect with me](https://linkedin.com/in/sakshi-rakate)
-
-💻 GitHub: [sakshirakate11](https://github.com/sakshirakate11)
-
----
-
-### 🚀 Build → Learn → Innovate → Improve
-
-⭐ Thanks for visiting my GitHub profile!
